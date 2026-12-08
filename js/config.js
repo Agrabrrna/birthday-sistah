@@ -2,7 +2,7 @@
 // Foto: letakkan file di assets/images/memories/ lalu sesuaikan "src" dan "alt".
 const CONFIG = {
   recipientName: "Mahisa Deya Inge Kanaya",
-  senderName: "adekmu yang ga pinter bikin kado",
+  senderName: "adek",
 
   welcome: {
     title: "A lil' birthday moment, just for you",
@@ -25,8 +25,8 @@ const CONFIG = {
   memories: [
     { src: "assets/images/memories/abahbunda.jpg", caption: "Such a warm photo, isn't it?", alt: "Foto kenangan 1" },
     { src: "assets/images/memories/bersamakusink.jpg", caption: "Kamu dengan kusink", alt: "Foto kenangan 2" },
-    { src: "assets/images/memories/senyum.jpg", caption: "Waw, teteh manis syekali senyumnya dan heartwarming smilenya", alt: "Foto kenangan 3" },
-    { src: "assets/images/memories/fotokita.jpg", caption: "Kita jarang foto berdua. jadi, yah adanya cuman ini", alt: "Foto kenangan 4" },
+    { src: "assets/images/memories/senyum.jpg", caption: "Waw, teteh manis syekali senyumnya dan heartwarming sekali smilenya", alt: "Foto kenangan 3" },
+    { src: "assets/images/memories/fotokita.jpg", caption: "Kita jarang foto berdua. jadi, yah...adanya cuman ini", alt: "Foto kenangan 4" },
     { src: "assets/images/memories/senyum2.jpg", caption: "A smile that warms the heart", alt: "Foto kenangan 5" },
     { src: "assets/images/memories/wisuda.jpg", caption: "Ini kamu di wisuda cakep banget, soon aku yang wisuda", alt: "Foto kenangan 6" },
   ],
