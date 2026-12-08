@@ -1,4 +1,4 @@
-# Somewhere Under The Same Sky
+# A lil' birthday moment, just for you
 
 Website ucapan ulang tahun interaktif berbasis HTML, CSS, dan JavaScript (tanpa build step).  
 Berisi perjalanan singkat beberapa *scene*: sambutan, ucapan, galeri kenangan, surat, hadiah, dan penutup, dilengkapi musik latar serta animasi.

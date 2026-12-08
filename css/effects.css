@@ -15,9 +15,9 @@
   opacity: 0.5;
   will-change: transform;
 }
-.aurora-1 { top: -22vmax; left: -14vmax; background: radial-gradient(circle, rgba(56, 189, 248, 0.55), transparent 68%); animation: aurora-a 26s ease-in-out infinite alternate; }
-.aurora-2 { bottom: -26vmax; right: -16vmax; background: radial-gradient(circle, rgba(129, 140, 248, 0.45), transparent 68%); animation: aurora-b 32s ease-in-out infinite alternate; }
-.aurora-3 { top: 30%; left: 40%; background: radial-gradient(circle, rgba(14, 165, 233, 0.35), transparent 70%); animation: aurora-c 38s ease-in-out infinite alternate; }
+.aurora-1 { top: -22vmax; left: -14vmax; background: radial-gradient(circle, rgba(244, 114, 182, 0.55), transparent 68%); animation: aurora-a 26s ease-in-out infinite alternate; }
+.aurora-2 { bottom: -26vmax; right: -16vmax; background: radial-gradient(circle, rgba(194, 65, 122, 0.45), transparent 68%); animation: aurora-b 32s ease-in-out infinite alternate; }
+.aurora-3 { top: 30%; left: 40%; background: radial-gradient(circle, rgba(217, 119, 87, 0.35), transparent 70%); animation: aurora-c 38s ease-in-out infinite alternate; }
 @keyframes aurora-a { from { transform: translate3d(0, 0, 0) scale(1); } to { transform: translate3d(12vw, 8vh, 0) scale(1.25); } }
 @keyframes aurora-b { from { transform: translate3d(0, 0, 0) scale(1.15); } to { transform: translate3d(-14vw, -10vh, 0) scale(0.95); } }
 @keyframes aurora-c { from { transform: translate3d(-8vw, 6vh, 0) scale(0.9); } to { transform: translate3d(10vw, -8vh, 0) scale(1.2); } }
@@ -33,7 +33,7 @@
   background: transparent;
   transition: background 1s var(--ease-soft);
 }
-body.is-starring .shooting-stars { background: rgba(1, 4, 10, 0.88); }
+body.is-starring .shooting-stars { background: rgba(18, 10, 14, 0.88); }
 
 .shooting-stars i {
   position: absolute;
@@ -76,7 +76,7 @@ body.is-starring .music-panel {
   pointer-events: none;
   z-index: 47;
   opacity: 0;
-  background: radial-gradient(circle, rgba(56, 189, 248, 0.22), rgba(56, 189, 248, 0.06) 45%, transparent 70%);
+  background: radial-gradient(circle, rgba(244, 114, 182, 0.22), rgba(244, 114, 182, 0.06) 45%, transparent 70%);
   transition: opacity 0.5s var(--ease-soft);
   will-change: transform;
 }
@@ -123,15 +123,15 @@ body.on-ending .grain { opacity: 0.18; }
   z-index: 49;
   mix-blend-mode: screen;
   background:
-    radial-gradient(circle at 0% 20%, rgba(56, 189, 248, 0.28), transparent 45%),
-    radial-gradient(circle at 100% 80%, rgba(129, 140, 248, 0.28), transparent 50%);
+    radial-gradient(circle at 0% 20%, rgba(244, 114, 182, 0.28), transparent 45%),
+    radial-gradient(circle at 100% 80%, rgba(194, 65, 122, 0.28), transparent 50%);
   animation: leak-pulse 8s ease-in-out infinite alternate;
 }
 @keyframes leak-pulse { from { opacity: 0.5; } to { opacity: 1; } }
 body.on-ending .light-leak {
   background:
-    radial-gradient(circle at 0% 100%, rgba(56, 189, 248, 0.3), transparent 50%),
-    radial-gradient(circle at 100% 0%, rgba(129, 140, 248, 0.26), transparent 45%);
+    radial-gradient(circle at 0% 100%, rgba(244, 114, 182, 0.3), transparent 50%),
+    radial-gradient(circle at 100% 0%, rgba(194, 65, 122, 0.26), transparent 45%);
 }
 
 /* ---------- Dust ---------- */

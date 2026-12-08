@@ -1,17 +1,17 @@
 // SEMUA konten personal ada di file ini. Ganti teks dan foto di sini saja.
 // Foto: letakkan file di assets/images/memories/ lalu sesuaikan "src" dan "alt".
 const CONFIG = {
-  recipientName: "Novi Yanti",
-  senderName: "dd",
+  recipientName: "Mahisa Deya Inge Kanaya",
+  senderName: "adekmu yang ga pinter bikin kado",
 
   welcome: {
-    title: "Somewhere Under The Same Sky",
-    subtitle: "A little story, made for someone special.",
-    startButton: "Start the Journey",
+    title: "A lil' birthday moment, just for you",
+    subtitle: "Cake, core memories, and all the love you deserve.",
+    startButton: " Start",
   },
 
   birthday: {
-    greeting: "Selamat ulang tahun, Kak Nop.",
+    greeting: "Selamat ulang tahun, mbak.",
     lines: [
       "Hari ini langit terasa sedikit lebih terang,",
       "Karena dunia sedang merayakan seseorang yang baik hati.",
@@ -45,7 +45,7 @@ const CONFIG = {
       icon: "sky",
       // Buket bunga dari foto (assets/images/ui/bouquet.jpg).
       flowerPhoto: "assets/images/ui/bouquet.jpg",
-      message: "Ini kado pertama aku kasih bunga ya, walau cuman tampilan doang, ehe. Kalau bunga saja punya banyak warna, semoga hidup kak novi juga dipenuhi banyak alasan untuk bahagia. Jangan pernah berhenti berharap, ya.",
+      message: "Ini kado pertama gw kasih bunga ya, walau cuman tampilan doang, ehe. Kalau bunga saja punya banyak warna, semoga hidup mba juga dipenuhi banyak alasan untuk bahagia. Jangan pernah berhenti berharap, ya.",
     },
     {
       title: "Kado Kedua",
@@ -62,16 +62,16 @@ const CONFIG = {
     },
   ],
 
-  // Hadiah rahasia: tampilan chat WhatsApp dari "Kimi Antonelli".
-  // Ganti photo dengan foto profil asli bila ada (mis. "assets/images/ui/kimi.webp").
+  // Hadiah rahasia: pesan ulang tahun yang dibayangkan dari seorang ayah.
   secretGift: {
-    contactName: "Kimi Antonelli",
-    photo: "assets/images/ui/kimi.jpg",
+    contactName: "Abah",
+    photo: null,
     messages: [
-      "Ciao Novi! 🎂",
-      "Happy 24th birthday, Novi Yanti! 🥳",
-      "Semoga tahun ini penuh kebahagiaan, seperti lap tercepat di hari Minggu. 🏎️💨",
-      "Keep smiling and keep chasing your dreams. Forza! 💙",
+      "Nduk, selamat ulang tahun, ya sayang. Andai Abah bisa ada di samping nduk hari ini, Abah ingin peluk nduk erat.",
+      "Abah selalu bangga melihat nduk bertahan, tumbuh, dan terus melangkah, bahkan saat hidup terasa berat.",
+      "Kalau hari ini rasa rindu datang, tak apa. Nduk boleh merindukan Abah sekaligus tetap menemukan bahagia.",
+      "Meski Abah tak lagi menemani nduk seperti dulu, kasih sayang dan semua kenangan kita akan selalu menjadi bagian dari dirimu.",
+      "Jaga dirimbaik-baik, ya, Nduk. Bahagialah tanpa merasa bersalah. Selamat bertambah usia. Abah menyayangi nduk, selalu. 🤍",
     ],
   },
 
@@ -81,7 +81,7 @@ const CONFIG = {
     "Kak novi, mungkin halaman ini sederhana dan ga seberapa dibandingkan dengan banyak hal lain yang pantas kak novi dapatkan. Tapi aku berharap, setidaknya ada sedikit senyum yang muncul ketika kak novi membacanya.",
     "Kalau suatu hari nanti kita sibuk dengan jalan masing-masing, aku berharap semoga kita tetap menjadi bagian kecil dari cerita baik yang pernah kita temui dalam hidup.",
     "So, here’s to 24. More laughter, more beautiful memories, more unexpected happiness, and more reasons to be proud of yourself.",
-    "Somewhere under the same sky, I hope life is always kind to you.",
+    "Hope this birthday leaves you with the kind of core memories that stay forever.",
     "Happy 24th birthday, Kak Novi.",
     "With lots of warmth, from someone who’s grateful to know you",
   ],
