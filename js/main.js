@@ -44,6 +44,13 @@
   // ---------- Birthday ----------
   $("birthday-greeting").textContent = CONFIG.birthday.greeting;
   paragraphs($("birthday-lines"), CONFIG.birthday.lines);
+  function showBirthdayPhoto() {
+    const photo = $("birthday-photo");
+    if (!photo || !CONFIG.birthday.photo) return;
+    const img = photo.querySelector("img");
+    if (!img.getAttribute("src")) img.src = CONFIG.birthday.photo;
+    photo.hidden = false;
+  }
 
   // ---------- Memories ----------
   const gallery = $("gallery");
@@ -435,7 +442,10 @@
 
   // ---------- Animasi per halaman ----------
   document.addEventListener("page:changed", (e) => {
-    if (e.detail.id === "birthday") Anim.revealLines($("birthday-lines"), 1200);
+    if (e.detail.id === "birthday") {
+      showBirthdayPhoto();
+      Anim.revealLines($("birthday-lines"), 1200);
+    }
     if (e.detail.id === "ending") {
           const photo = $("ending-photo");
           photo.classList.add("is-shown");
@@ -447,7 +457,10 @@
         }
   });
   // Halaman awal saat load dengan hash langsung
-  if (Nav.current === "birthday") Anim.revealLines($("birthday-lines"), 1200);
+  if (Nav.current === "birthday") {
+    showBirthdayPhoto();
+    Anim.revealLines($("birthday-lines"), 1200);
+  }
     if (Nav.current === "ending") {
       $("ending-photo").classList.add("is-shown");
       Anim.revealLines($("ending-body"), 1800);

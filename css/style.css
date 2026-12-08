@@ -183,6 +183,17 @@ button { font-family: inherit; }
 }
 .subtitle-lines p.is-shown { opacity: 1; transform: none; }
 #birthday-greeting { color: var(--soft-white); text-shadow: 0 2px 18px rgba(80, 50, 35, 0.35); }
+.birthday-photo { margin: var(--space-2) auto 0; }
+.birthday-photo img {
+  display: inline-block;
+  width: auto;
+  height: auto;
+  max-width: min(72vw, 320px);
+  max-height: 30vh;
+  object-fit: contain;
+  border-radius: 12px;
+  box-shadow: 0 14px 40px rgba(0, 0, 0, 0.35);
+}
 
 /* ---------- Memories / polaroid ---------- */
 

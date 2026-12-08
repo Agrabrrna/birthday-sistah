@@ -1,1 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8ec5e8"/><stop offset="1" stop-color="#5f8fa8"/></linearGradient></defs><rect width="64" height="64" rx="14" fill="url(#g)"/><circle cx="32" cy="26" r="10" fill="#f5eedc"/><path d="M8 46q8-8 16 0t16 0 16 0v18H8z" fill="#2c3e50" opacity=".55"/><text x="32" y="31" font-size="12" text-anchor="middle" fill="#5f8fa8">✦</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f8d5df"/>
+      <stop offset="1" stop-color="#e9a9bb"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="url(#bg)"/>
+  <path d="M14 45h36l-4 9H18z" fill="#704b3a"/>
+  <path d="M17 33h30v14H17z" fill="#f8eee5" stroke="#704b3a" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M17 34c4 0 4 4 8 4s4-4 8-4 4 4 8 4 4-4 8-4v5c-4 0-4 4-8 4s-4-4-8-4-4 4-8 4-4-4-8-4z" fill="#c87991"/>
+  <path d="M29 22h6v11h-6z" rx="1" fill="#704b3a"/>
+  <path d="M32 13c5 5 4 9 0 10-4-1-5-5 0-10z" fill="#f4a84e"/>
+  <path d="M32 17c2 2 2 4 0 5-2-1-2-3 0-5z" fill="#fff0bd"/>
+  <path d="M12 25l1.5 3.5L17 30l-3.5 1.5L12 35l-1.5-3.5L7 30l3.5-1.5z" fill="#fff7ed"/>
+  <path d="M52 22l1.2 2.8L56 26l-2.8 1.2L52 30l-1.2-2.8L48 26l2.8-1.2z" fill="#fff7ed"/>
+</svg>
